@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Ti Mi Amor ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#ffd1dc);
+}
+
+/* Corazones flotando */
+.corazon{
+    position:absolute;
+    bottom:-50px;
+    color:white;
+    font-size:30px;
+    animation:subir linear infinite;
+    z-index:1;
+}
+
+@keyframes subir{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+.tarjeta{
+    position:relative;
+    z-index:10;
+    width:90%;
+    max-width:700px;
+    background:rgba(255,255,255,0.95);
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.corazon-central{
+    font-size:70px;
+    animation:latido 1s infinite;
+}
+
+@keyframes latido{
+    50%{
+        transform:scale(1.2);
+    }
+}
+
+h1{
+    color:#ff3366;
+    margin:15px 0;
+}
+
+p{
+    color:#555;
+    line-height:1.8;
+    margin-top:15px;
+    font-size:18px;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:#ff3366;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.firma{
+    margin-top:20px;
+    color:#ff3366;
+    font-weight:bold;
+    font-size:20px;
+}
+</style>
+</head>
+<body>
+
+<!-- Corazones -->
+<div class="corazon" style="left:5%; animation-duration:8s;">❤️</div>
+<div class="corazon" style="left:15%; animation-duration:10s;">❤️</div>
+<div class="corazon" style="left:25%; animation-duration:7s;">❤️</div>
+<div class="corazon" style="left:35%; animation-duration:12s;">❤️</div>
+<div class="corazon" style="left:45%; animation-duration:9s;">❤️</div>
+<div class="corazon" style="left:55%; animation-duration:11s;">❤️</div>
+<div class="corazon" style="left:65%; animation-duration:8s;">❤️</div>
+<div class="corazon" style="left:75%; animation-duration:13s;">❤️</div>
+<div class="corazon" style="left:85%; animation-duration:9s;">❤️</div>
+<div class="corazon" style="left:95%; animation-duration:10s;">❤️</div>
+
+<div class="tarjeta">
+
+    <div class="corazon-central">❤️</div>
+
+    <h1>Muchos Éxitos en Tus Exámenes</h1>
+
+    <p>
+        Mi amor, quiero desearte todo el éxito del mundo en tus exámenes.
+        Sé cuánto te has esforzado y cuánto has trabajado para llegar hasta aquí.
+    </p>
+
+    <p>
+        Confía en ti, en tu inteligencia y en todo lo que has aprendido.
+        Estoy seguro de que lo harás increíble porque eres una persona
+        muy capaz y dedicada.
+    </p>
+
+    <p>
+        Recuerda que siempre estaré apoyándote y celebrando cada uno de tus logros.
+        Estoy muy orgulloso de ti. ❤️
+    </p>
+
+    <div class="firma">
+        Te amo muchísimo 💕
+    </div>
+
+    <button onclick="window.open('imagen.jpg','_blank')">
+        Ver nuestra foto 📸❤️
+    </button>
+
+</div>
+
+</body>
+</html>
